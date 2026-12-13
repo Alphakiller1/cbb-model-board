@@ -1,1 +1,3 @@
 id,week_id,recorded_at,model_generated_at,model_version,away,home,tip,market,player_name,metric,side,line,price,book,result,units,clv,clv_status,top20
+39b152c78f5c03267f5ae9f28c4afb8433c1b01d7dba111ae8ef1d13fcfb80b3,cbb-2026-12-14,2026-12-13T19:26:43Z,2026-12-13T19:26:41.180532+00:00,chase-cbb-score-sharp-v4@6325e127491e,N'Western St,UT Martin,2026-12-15T00:00:00Z,spread,,,away,10.5,-116.0,DraftKings,,,,pending_close,True
+57eae68800b8ee4ebc3a76b485114fac113f6b7a974096857c37a0cc1b348e8a,cbb-2026-12-14,2026-12-13T19:26:43Z,2026-12-13T19:26:41.180532+00:00,chase-cbb-score-sharp-v4@6325e127491e,N'Western St,UT Martin,2026-12-15T00:00:00Z,total,,,over,128.5,-115.0,DraftKings,,,,pending_close,True
